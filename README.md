@@ -1,16 +1,27 @@
-## Hi there 👋
+# Hi, I'm Dhatri 👋
 
-<!--
-**dhatri279/dhatri279** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+BTech CSE student specialising in **Cybersecurity and Digital Forensics** at VIT Bhopal University.
+I'm focused on building practical security tools — not just theory — and preparing for
+research internships and cybersecurity roles.
 
-Here are some ideas to get you started:
+## 🛠️ Skills
+- **Languages:** Java (strongest), Python, C++, HTML
+- **Tools:** Linux, Wireshark, Git & GitHub
+- **Core:** DBMS, OOP, Computer Networks
+- **Currently learning:** deeper cybersecurity tooling, DSA, GATE CS
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🔐 Projects
+### SentinelLite — security log & network threat analyser *(building now)*
+Python + HTML (Flask + SQLite) tool that parses security logs and detects
+brute-force attacks and port scans, with a dashboard and CSV export.
+
+### Secure File Sharing with Expiry *(planned next)*
+Password-protected file sharing with download limits, auto-delete and an audit log.
+
+### WebShield *(planned)*
+Website security scanner + phishing link checker in one tool.
+
+## 🎯 Focus right now
+- GATE CS preparation
+- Summer research internship in cybersecurity / systems / networking
+- Finishing SentinelLite properly with docs and screenshots
